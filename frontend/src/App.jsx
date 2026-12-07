@@ -39,6 +39,7 @@ export default function App() {
   const [uploadOpen, setUploadOpen] = useState(false);
 
   const [summary, setSummary] = useState(null);
+  const [recentTransactions, setRecentTransactions] = useState([]);
   const [transactionsData, setTransactionsData] = useState({
     items: [],
     total: 0,
@@ -61,8 +62,12 @@ export default function App() {
   const fetchSummary = useCallback(async () => {
     setLoadingSummary(true);
     try {
-      const data = await getAnalyticsSummary();
-      setSummary(data);
+      const [summaryData, recentData] = await Promise.all([
+        getAnalyticsSummary(),
+        getTransactions(),
+      ]);
+      setSummary(summaryData);
+      setRecentTransactions((recentData?.items || []).slice(0, 5));
     } catch (err) {
       showToast("error", extractApiError(err, "Unable to connect to FinSight backend."));
     } finally {
@@ -321,7 +326,7 @@ export default function App() {
                     </button>
                   </div>
                   <div className="divide-y divide-slate-800/70">
-                    {transactionsData.items.slice(0, 5).map((tx) => (
+                    {recentTransactions.map((tx) => (
                       <div
                         key={tx.id}
                         className="flex items-center justify-between gap-4 py-3 text-xs"

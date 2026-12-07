@@ -3,6 +3,7 @@ from pathlib import Path
 from typing import Optional
 
 from fastapi import APIRouter, Depends, File, HTTPException, Query, UploadFile, status
+from sqlalchemy import or_
 from sqlalchemy.orm import Session
 
 from database import get_db
@@ -113,7 +114,12 @@ def list_transactions(
 
     if search and search.strip():
         pattern = f"%{search.strip()}%"
-        query = query.filter(Transaction.description.ilike(pattern))
+        query = query.filter(
+            or_(
+                Transaction.description.ilike(pattern),
+                Transaction.anomaly_reason.ilike(pattern),
+            )
+        )
 
     items = query.order_by(Transaction.date.desc(), Transaction.id.desc()).all()
 
