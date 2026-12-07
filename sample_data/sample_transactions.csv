@@ -1,0 +1,61 @@
+date,description,amount,type
+2026-09-01,Monthly Tech Payroll Deposit,5400.00,income
+2026-09-02,City Power & Electric Bill,-128.40,expense
+2026-09-03,Trader Joes Grocery Run,-74.25,expense
+2026-09-04,Metro Transit Monthly Pass,-85.00,expense
+2026-09-05,Starbucks Morning Coffee,-6.75,expense
+2026-09-07,Fiber Internet Subscription,-69.99,expense
+2026-09-08,Amazon Household Essentials,-52.30,expense
+2026-09-10,Chipotle Lunch Bowl,-15.80,expense
+2026-09-12,Spotify Duo Plan,-16.99,expense
+2026-09-13,CVS Pharmacy Prescription,-28.50,expense
+2026-09-14,Uber Ride Downtown,-22.40,expense
+2026-09-15,Freelance UI Consulting,850.00,income
+2026-09-16,Whole Foods Market,-89.60,expense
+2026-09-18,Target Home Storage,-64.20,expense
+2026-09-19,AMC Theatres Movie Tickets,-34.00,expense
+2026-09-20,Shell Gas Station,-48.10,expense
+2026-09-22,Mobile Wireless Plan,-55.00,expense
+2026-09-23,Sweetgreen Salad Dinner,-18.45,expense
+2026-09-24,Apple Store MacBook Pro Purchase,-2499.00,expense
+2026-09-27,Netflix Premium Plan,-22.99,expense
+2026-10-01,Monthly Tech Payroll Deposit,5400.00,income
+2026-10-02,City Power & Electric Bill,-134.10,expense
+2026-10-03,Trader Joes Weekly Groceries,-81.15,expense
+2026-10-04,Metro Transit Monthly Pass,-85.00,expense
+2026-10-06,Blue Bottle Coffee,-7.50,expense
+2026-10-07,Fiber Internet Subscription,-69.99,expense
+2026-10-09,Uniqlo Autumn Apparel,-94.50,expense
+2026-10-10,Dental Hygiene Copay,-45.00,expense
+2026-10-11,Panera Bread Lunch,-19.20,expense
+2026-10-12,Spotify Duo Plan,-16.99,expense
+2026-10-14,Uber Airport Shuttle,-46.80,expense
+2026-10-15,Side Project SaaS Payout,420.00,income
+2026-10-16,Amazon Electronics Cable,-31.90,expense
+2026-10-18,Nobu Fine Dining Group Celebration,-685.00,expense
+2026-10-20,Shell Gas Station,-51.30,expense
+2026-10-22,Mobile Wireless Plan,-55.00,expense
+2026-10-24,Whole Foods Market,-92.40,expense
+2026-10-26,Steam Autumn Indie Games,-39.99,expense
+2026-10-27,Netflix Premium Plan,-22.99,expense
+2026-10-29,Walgreens Vitamins & Care,-32.10,expense
+2026-11-01,Monthly Tech Payroll Deposit,5400.00,income
+2026-11-02,City Power & Electric Bill,-141.80,expense
+2026-11-03,Trader Joes Weekly Groceries,-78.90,expense
+2026-11-04,Metro Transit Monthly Pass,-85.00,expense
+2026-11-06,Starbucks Espresso & Pastry,-11.40,expense
+2026-11-07,Fiber Internet Subscription,-69.99,expense
+2026-11-09,Target Kitchen Supplies,-58.75,expense
+2026-11-10,Uber Late Night Ride,-27.60,expense
+2026-11-12,Emergency Out-of-Network Clinic Visit,-1150.00,expense
+2026-11-13,Spotify Duo Plan,-16.99,expense
+2026-11-15,Freelance Design Retainer,950.00,income
+2026-11-16,Ramen Nagi Dinner,-26.50,expense
+2026-11-18,Amazon Winter Jacket,-118.00,expense
+2026-11-20,Chevron Gas Station,-49.25,expense
+2026-11-22,Mobile Wireless Plan,-55.00,expense
+2026-11-23,Whole Foods Market,-86.30,expense
+2026-11-25,CVS Pharmacy First Aid,-24.80,expense
+2026-11-26,Last-Minute International Flight Booking,-1380.00,expense
+2026-11-27,Netflix Premium Plan,-22.99,expense
+2026-11-29,AMC IMAX Weekend Tickets,-42.50,expense
